@@ -1,0 +1,15 @@
+<?xml version = "1.0" encoding ="UTF-8"?>
+<company>
+    <name>Công ty TNHH ABC</name>
+    <director>
+        <name>Nguyễn Văn An </name>
+    </director>
+    <address>
+        <street>123 Đường Trần HƯng Đạo </stress>
+        <city>Hà Nôi </city>
+    </address>
+    <contact>
+        <phone>0123456789</phone>
+        <taxcode>0101234567</taxcode>
+    </contact>
+</company>

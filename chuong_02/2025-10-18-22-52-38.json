@@ -1,0 +1,26 @@
+[
+    {
+        "loai": "vàng",
+        "so_luong": 2.0,
+        "don_gia": 14999999.0,
+        "thanh_tien": 29999998.0
+    },
+    {
+        "loai": "vàng",
+        "so_luong": 1.0,
+        "don_gia": 14999999.0,
+        "thanh_tien": 14999999.0
+    },
+    {
+        "loai": "vàng",
+        "so_luong": 3.0,
+        "don_gia": 14999999.0,
+        "thanh_tien": 44999997.0
+    },
+    {
+        "loai": "vàng",
+        "so_luong": 1.0,
+        "don_gia": 14999999.0,
+        "thanh_tien": 14999999.0
+    }
+]

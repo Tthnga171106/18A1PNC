@@ -1,0 +1,16 @@
+<?xml versipon ="1.0" encoding ="UTF-8"?>
+<student>
+    <student id ="SV001">
+        <name>Nguyễn Văn A</name>
+        <year>2003</year>
+        <class>CTK45A</class>
+        <gender>Nam</gender>
+    </student>
+
+    <student id="SV002">
+        <name>Trần Thị B</name>
+        <year>2004</year>
+        <class>CTK45B</class>
+        <gender>Nữ</gender>
+    </student>
+</students>

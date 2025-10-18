@@ -1,0 +1,28 @@
+{
+  "company": {
+    "name": "Công ty TNHH Đất Việt",
+    "address": "Giải Phóng - Hà Nội"
+  },
+  "departments": [
+    {
+      "name": "Đơn vị A1",
+      "employees": ["An", "Bình", "Chi"]
+    },
+    {
+      "name": "Đơn vị A2",
+      "employees": ["Dũng", "Hà", "Hải", "Linh"]
+    },
+    {
+      "name": "Đơn vị A3",
+      "employees": ["Nam"]
+    },
+    {
+      "name": "Đơn vị A4",
+      "employees": ["Thảo", "Khang"]
+    },
+    {
+      "name": "Đơn vị A5",
+      "employees": ["Yến"]
+    }
+  ]
+}
